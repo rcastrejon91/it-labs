@@ -2,7 +2,7 @@
 
 Interactive IT help desk and SOC practice labs that run entirely in the browser.
 
-Open `index.html` (or the GitHub Pages site) and pick a ticket. Each lab gives you a simulated Linux terminal with its own users, files, services and logs. Nothing touches a real system.
+Download this repository, open `index.html` in a browser, and pick a ticket. Each lab gives you a simulated Linux terminal with its own users, files, services and logs. Nothing touches a real system.
 
 ## Labs
 
@@ -24,3 +24,9 @@ Each lab has Briefing, progressive Hints, a Check button that says exactly what 
 One self-contained HTML file with inline CSS and JavaScript. No dependencies, works offline and on phones.
 
 Westside Family Clinic and everyone in it are fictional.
+
+## Contact
+
+Have a project or collaboration in mind? [Contact Ricardo](https://github.com/rcastrejon91/aitaskflo-platform/issues/new?template=project-inquiry.yml). GitHub sign-in is required, and inquiries are public; keep the first message to a non-sensitive project summary.
+
+[Explore more projects](https://github.com/rcastrejon91/aitaskflo-platform)
